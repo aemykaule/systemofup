@@ -1,0 +1,21 @@
+.sidebar {
+    width: 240px;
+    background-color: #cfe3dc;
+  /* parecido com o seu verde */
+}
+
+
+.sidebar a:hover {
+    background-color: #b7d5cc;
+}
+
+.sidebar a {
+    background-color: #cfe3dc;
+    color: #1f3d3d;
+    text-decoration: none;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+

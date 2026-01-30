@@ -1,0 +1,52 @@
+body {
+    min-height: 100vh;
+    background-color: #cfe3dc;
+    margin: 0;
+    padding: 0;
+}
+/* layout principal */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.conteudo {
+    flex: 1;
+    background-color: #cfe3dc;
+    padding: 20px;
+    margin: 0;
+}
+
+.add {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+
+
+.square1, .square2, .square3 {
+    width: 220px;
+    margin: 2rem;
+    height: 190px;
+    background-color: #5E929F;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;      /* um embaixo do outro */
+    align-items: center;         /* centraliza na horizontal */
+    justify-content: center;     /* centraliza na vertical */
+    gap: 10px;                   /* espaço entre texto e ícone */
+    cursor: pointer;
+}
+
+.square1:hover, .square2:hover, .square3:hover {
+    background-color: #4f7a85;
+} 
+
+.add i{
+    font-size: 4.6rem;
+    color: #0F2330;
+    justify-content: center;
+    align-items: center;
+
+}
